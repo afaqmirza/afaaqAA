@@ -1,0 +1,9 @@
+flask
+flask-cors
+pandas
+openpyxl
+deep-translator
+qrcode
+pillow
+undetected-chromedriver
+selenium
